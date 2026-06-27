@@ -1,0 +1,35 @@
+.container {
+  width: 900px;
+  margin: 30px auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: skyblue;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 70px;
+  height: 70px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 22px;
+  text-transform: capitalize;
+}
